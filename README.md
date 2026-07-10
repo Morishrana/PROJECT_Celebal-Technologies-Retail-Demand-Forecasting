@@ -59,6 +59,10 @@ Metrics used:
 - Feature importance visualization
 - Submission CSV
 
+## Feature Importance
+
+![Feature Importance](images/feature_importance.png)
+
 ## Installation
 
 ```bash
