@@ -80,3 +80,12 @@ python src/predict.py
 ## Author
 
 Morish Rana
+
+
+## Future Improvements
+
+- Implement recursive multi-step forecasting using lag features.
+- Hyperparameter tuning with Optuna.
+- Experiment with LightGBM and CatBoost.
+- Deploy the model using FastAPI.
+- Automate training and prediction pipeline.
